@@ -1,1 +1,1 @@
-student registration from
+student registration form
