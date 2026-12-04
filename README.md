@@ -1,1 +1,1 @@
- byeee
+student registration from
